@@ -1,1 +1,1 @@
-# divny-legal
+# divny-legal-documents
