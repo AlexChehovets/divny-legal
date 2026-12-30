@@ -49,7 +49,7 @@ You agree not to misuse the App, interfere with its operation, attempt unauthori
 
 ## 8. Third-party services and Apple
 
-The App relies on services from Apple (App Store, Sign in with Apple, notifications). Their terms apply to your use of them. **Apple acknowledgments** (required for apps distributed through the App Store):
+The App relies on services from Apple (App Store, notifications). Their terms apply to your use of them. **Apple acknowledgments** (required for apps distributed through the App Store):
 
 (a) These Terms are between you and us only, not Apple; we, not Apple, are responsible for the App and its content.
 (b) Apple has no obligation to provide maintenance or support for the App.

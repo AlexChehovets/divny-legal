@@ -14,7 +14,6 @@ The controller of your information is Chehovets Oleksii Anatoliiovych, an indivi
 - Divny stores your name, food preferences, allergies, meal plans, shopping list, favourites and cooking history **on your device**. We do not operate an account database and we do not receive this information.
 - We do **not** sell your information, we do **not** share it for advertising, and we do **not** track you across other companies' apps or websites.
 - The App does not currently contain third-party advertising or analytics software.
-- If you sign in with Apple, Apple tells the App a user identifier and, if you choose to share it, your email address. The App keeps these on your device.
 - Purchases are processed by Apple. We never see your payment card.
 
 ## 3. Information the App handles
@@ -25,7 +24,6 @@ The controller of your information is Chehovets Oleksii Anatoliiovych, an indivi
 | Food preferences | Diet type, allergies, cooking tools, time and goals, number of people, free-text notes | On your device | To select and filter meals |
 | Plans and lists | Week plan, single meals, grocery list, bought items | On your device | To provide the App's core features |
 | Activity | Favourite meals, cooked or skipped meals, ratings and reasons you give | On your device | To show history and improve your suggestions |
-| Sign in with Apple | Apple user identifier, email or Apple private relay address (only if you sign in) | On your device | To show your sign-in status |
 | Subscription status | Whether you hold an active subscription or trial | Handled by Apple (StoreKit) | To unlock paid features |
 | Notifications | Your permission choice and the reminders you schedule (for example cooking timers or a trial-ending reminder) | On your device | To deliver reminders you asked for |
 
@@ -39,7 +37,7 @@ We use the information held on your device only to: (a) generate and filter meal
 
 ## 5. Information we receive from or share with others
 
-- **Apple.** Sign in with Apple, the App Store, StoreKit and notifications are provided by Apple Inc. Apple handles that information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+- **Apple.** The App Store, StoreKit and notifications are provided by Apple Inc. Apple handles that information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 - **Legal and safety.** We may disclose information if required by law or to protect rights, safety and security. Because we do not hold your App data, there is generally nothing to disclose.
 - **Business transfers.** If we sell or reorganise the App, any information we hold may transfer to the successor, which must honour this policy.
 
@@ -51,9 +49,8 @@ Data in the App stays on your device until you delete it. You can:
 
 - change or clear your preferences, plan, favourites and history inside the App;
 - delete **all** App data with **Delete my data** in Profile, or by deleting the App from your device;
-- if you signed in with Apple, deleting the App removes the sign-in details kept by the App.
 
-Sign in with Apple can also be revoked in your device's Settings → [your name] → Sign-In & Security → Sign in with Apple. Backups you make with iCloud or iTunes may contain App data; they are governed by your Apple settings.
+Backups you make with iCloud or iTunes may contain App data; they are governed by your Apple settings.
 
 ## 7. Security
 
